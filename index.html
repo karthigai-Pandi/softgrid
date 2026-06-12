@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>City Search Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card">
+        <p class="eyebrow">Live Weather</p>
+        <h1>City Search Weather App</h1>
+        <p class="subtext">Check the current conditions for any city in seconds.</p>
+
+        <form id="weather-form" class="search-row" autocomplete="off">
+          <input
+            id="city-input"
+            type="text"
+            placeholder="Enter a city name"
+            aria-label="City name"
+            required
+          />
+          <button type="submit">Search</button>
+        </form>
+
+        <article id="weather-card" class="weather-card hidden" aria-live="polite">
+          <div class="weather-top">
+            <div>
+              <p id="city-name" class="city-name"></p>
+              <p id="date-label" class="date-label"></p>
+            </div>
+            <div id="weather-icon" class="weather-icon" aria-hidden="true"></div>
+          </div>
+
+          <div class="temp-row">
+            <span id="temperature" class="temperature"></span>
+            <span id="description" class="description"></span>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-box">
+              <span>Humidity</span>
+              <strong id="humidity"></strong>
+            </div>
+            <div class="metric-box">
+              <span>Wind</span>
+              <strong id="wind"></strong>
+            </div>
+            <div class="metric-box">
+              <span>Feels like</span>
+              <strong id="feels-like"></strong>
+            </div>
+          </div>
+        </article>
+
+        <p id="status-message" class="status-message"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
